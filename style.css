@@ -201,6 +201,9 @@ a { color: var(--accent-2); text-decoration: none; }
 .cert:hover { border-color: var(--accent); transform: translateX(6px); }
 .cert-icon { font-size: 1.8rem; }
 .cert p { color: var(--muted); font-size: .9rem; }
+.cert-badge { justify-content: center; padding: 1.4rem; }
+.cert-badge:hover { transform: none; }
+.cert-badge iframe { border-radius: 10px; background: #fff; }
 
 /* Services */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; }
