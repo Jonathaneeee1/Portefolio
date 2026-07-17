@@ -152,3 +152,28 @@ backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smo
 
 // ===== Année du footer =====
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// ===== Visionneuse de certificats (lightbox) =====
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = lightbox.querySelector("img");
+
+document.querySelectorAll(".cert-zoom").forEach(btn => {
+  btn.addEventListener("click", () => {
+    lightboxImg.src = btn.dataset.img;
+    lightboxImg.alt = btn.getAttribute("aria-label") || "Certificat agrandi";
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+});
+
+function closeLightbox() {
+  lightbox.hidden = true;
+  lightboxImg.src = "";
+  document.body.style.overflow = "";
+}
+lightbox.addEventListener("click", e => {
+  if (e.target !== lightboxImg) closeLightbox();
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
+});

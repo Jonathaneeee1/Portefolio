@@ -153,20 +153,57 @@
             <span class="chip">Git</span><span class="chip">Windows</span><span class="chip">Linux</span>
             <span class="chip">Réseaux</span><span class="chip">Hardware</span>
           </div>
-          <h3 style="margin-top:2rem">🏅 Certifications</h3>
-          <div class="certs">
-            <div class="cert">
-              <div class="cert-icon">🎓</div>
-              <div><strong>CS50 – Harvard University</strong><p>Informatique fondamentale (via edX)</p></div>
+        </div>
+      </div>
+
+      <h3 class="certs-title reveal">🏅 Diplômes &amp; certifications</h3>
+      <div class="certs-gallery">
+        <figure class="cert-card reveal">
+          <button class="cert-zoom" data-img="certs/cert-cs50.png" aria-label="Agrandir le certificat CS50">
+            <img src="certs/cert-cs50.png" alt="Certificat CS50x — Harvard University" loading="lazy">
+            <span class="zoom-hint">🔍</span>
+          </button>
+          <figcaption>
+            <strong>CS50x — Harvard University</strong>
+            <p>Informatique fondamentale · 2025</p>
+            <div class="cert-links">
+              <a href="https://cs50.harvard.edu/certificates/c1af4c0c-0da0-4241-9d1e-5213a255706c" target="_blank" rel="noopener">✓ Vérifier</a>
+              <a href="certs/cert-cs50.pdf" target="_blank">📄 PDF</a>
             </div>
-            <div class="cert">
-              <div class="cert-icon">🇺🇳</div>
-              <div><strong>Certificat des Nations Unies</strong><p>Octobre 2025</p></div>
+          </figcaption>
+        </figure>
+        <figure class="cert-card reveal delay-1">
+          <button class="cert-zoom" data-img="certs/cert-python.png" aria-label="Agrandir le certificat Python Essentials 1">
+            <img src="certs/cert-python.png" alt="Certificat Python Essentials 1 — Cisco Networking Academy &amp; OpenEDG Python Institute" loading="lazy">
+            <span class="zoom-hint">🔍</span>
+          </button>
+          <figcaption>
+            <strong>Python Essentials 1 — Cisco / Python Institute</strong>
+            <p>Programmation Python · Juillet 2026</p>
+            <div class="cert-links">
+              <a href="certs/cert-python.pdf" target="_blank">📄 PDF</a>
             </div>
-            <div class="cert cert-badge">
-              <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="5cbbb0df-4ebe-4777-9cf9-7627a175c36e" data-share-badge-host="https://www.credly.com"></div>
+          </figcaption>
+        </figure>
+        <figure class="cert-card reveal delay-2">
+          <button class="cert-zoom" data-img="certs/cert-un.png" aria-label="Agrandir le certificat des Nations Unies">
+            <img src="certs/cert-un.png" alt="Certificat Cybercrime — Nations Unies (UNODC)" loading="lazy">
+            <span class="zoom-hint">🔍</span>
+          </button>
+          <figcaption>
+            <strong>Cybercrime — Nations Unies (UNODC)</strong>
+            <p>Cybersécurité · Octobre 2025</p>
+            <div class="cert-links">
+              <a href="certs/cert-un.pdf" target="_blank">📄 PDF</a>
             </div>
-          </div>
+          </figcaption>
+        </figure>
+        <div class="cert-card cert-card-badge reveal delay-3">
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="5cbbb0df-4ebe-4777-9cf9-7627a175c36e" data-share-badge-host="https://www.credly.com"></div>
+          <figcaption>
+            <strong>Badge Credly</strong>
+            <p>Badge vérifiable en ligne</p>
+          </figcaption>
         </div>
       </div>
     </section>
@@ -327,6 +364,12 @@
   </footer>
 
   <button id="backTop" title="Retour en haut" aria-label="Retour en haut">↑</button>
+
+  <!-- Visionneuse de certificats -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Fermer la visionneuse">✕</button>
+    <img src="" alt="Certificat agrandi">
+  </div>
 
   <script src="script.js"></script>
   <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
