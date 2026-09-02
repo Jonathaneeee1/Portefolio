@@ -3,7 +3,9 @@ const roles = [
   "Développeur Web 💻",
   "Technicien Informatique 🔧",
   "Étudiant en TIC 🎓",
-  "Certifié CS50 Harvard 🏅"
+  "Certifié CS50 Harvard 🏅",
+  "Certifié PCEP Python Institute 🐍",
+  "Créateur de jeux Roblox 🎮"
 ];
 const typedEl = document.getElementById("typed");
 let roleIdx = 0, charIdx = 0, deleting = false;
@@ -177,3 +179,41 @@ lightbox.addEventListener("click", e => {
 document.addEventListener("keydown", e => {
   if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
 });
+
+// ===== Formulaire de contact (mailto pré-rempli) =====
+const contactForm = document.getElementById("contactForm");
+const formNote = document.getElementById("formNote");
+
+function setNote(msg, isError) {
+  if (!formNote) return;
+  formNote.textContent = msg;
+  formNote.classList.toggle("error", !!isError);
+}
+
+if (contactForm) {
+  contactForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const data = new FormData(contactForm);
+    const val = k => (data.get(k) || "").toString().trim();
+    const nom = val("nom"), email = val("email"), message = val("message");
+    const sujet = val("sujet") || "Message depuis le portfolio";
+
+    if (!nom || !email || !message) {
+      setNote("Merci de renseigner votre nom, votre email et votre message.", true);
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setNote("Cette adresse email ne semble pas valide.", true);
+      return;
+    }
+
+    const corps = `${message}
+
+—
+${nom} — ${email}`;
+    window.location.href =
+      "mailto:ndiayejonathan2@gmail.com?subject=" + encodeURIComponent(sujet) +
+      "&body=" + encodeURIComponent(corps);
+    setNote("Votre messagerie s'ouvre avec le message pré-rempli ✉️", false);
+  });
+}
