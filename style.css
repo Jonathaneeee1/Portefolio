@@ -286,6 +286,9 @@ a { color: var(--accent-2); text-decoration: none; }
 }
 .tl-card h3 { font-size: 1.05rem; margin-bottom: .3rem; }
 .tl-card p { color: var(--muted); font-size: .95rem; }
+.tl-list { margin: .6rem 0 0 1.1rem; color: var(--muted); font-size: .92rem; display: grid; gap: .35rem; }
+.tl-list strong { color: var(--text, #e2e8f0); }
+.cert-zoom img[src$="badge-snowflake.png"] { padding: .8rem; }
 
 /* Projets */
 .filters { display: flex; gap: .7rem; flex-wrap: wrap; margin-bottom: 1.8rem; }

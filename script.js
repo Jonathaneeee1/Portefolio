@@ -1,10 +1,10 @@
 // ===== Effet machine à écrire =====
 const roles = [
-  "Développeur Web 💻",
-  "Technicien Informatique 🔧",
-  "Étudiant en TIC 🎓",
+  "Futur Data Engineer 📊",
+  "Développeur Python & SQL 🐍",
+  "Certifié Snowflake ❄️",
+  "Ex-stagiaire SYLVERSYS 🌍",
   "Certifié CS50 Harvard 🏅",
-  "Certifié PCEP Python Institute 🐍",
   "Créateur de jeux Roblox 🎮"
 ];
 const typedEl = document.getElementById("typed");
